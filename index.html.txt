@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vine - Verified Property Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Inter', sans-serif; }
+        body { background:#f5f5f5; color:#111; }
+        header { background:#4B0082; color:white; padding:30px 20px; text-align:center; }
+        header h1 { font-size:2.5rem; margin-bottom:10px; }
+        header p { font-size:1.2rem; }
+        section { padding:50px 20px; max-width:900px; margin:0 auto; text-align:center; }
+        section h2 { font-size:2rem; margin-bottom:20px; color:#4B0082; }
+        section p { font-size:1rem; margin-bottom:30px; line-height:1.6; }
+        .btn { background:#4B0082; color:white; padding:15px 30px; border:none; border-radius:5px; font-size:1rem; cursor:pointer; text-decoration:none; }
+        .waitlist-form { display:flex; flex-direction: column; align-items:center; }
+        .waitlist-form input { padding:15px; width:80%; max-width:400px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc; }
+        footer { text-align:center; padding:20px; background:#222; color:white; }
+        @media(min-width:768px) {
+            section { text-align:left; }
+            .waitlist-form { flex-direction: row; gap:10px; }
+            .waitlist-form input { margin-bottom:0; flex:1; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Vine</h1>
+    <p>Verified Property Platform | Rent, Buy, and Pay Safely</p>
+</header>
+
+<section>
+    <h2>Why Vine?</h2>
+    <p>Stop wasting time with unreliable agents. Vine connects you with verified agents and landlords, making property transactions safe, fast, and transparent. Save money on agency fees and find the property you need with confidence.</p>
+</section>
+
+<section>
+    <h2>Coming Soon</h2>
+    <p>Sign up now to join the waitlist and be the first to experience Vine!</p>
+    <form class="waitlist-form" action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST" target="_blank">
+        <input type="email" name="https://docs.google.com/forms/d/e/1FAIpQLSe1zDIuXEHcKaQtnfsgSjNc6i3G3y9fvANTiHYpQhOPFbwSSg/viewform?usp=publish-editor" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Join Waitlist</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2026 Vine. All rights reserved.
+</footer>
+
+</body>
+</html>
